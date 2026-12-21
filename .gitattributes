@@ -1,0 +1,11 @@
+# Preserve LF line endings across platforms so crates/dart_kernel/src/lib.rs
+# keeps the exact SHA-256 recorded in crates/dart_kernel/anneal/receipt.json.
+* text=auto eol=lf
+*.rs text eol=lf
+*.lean text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.bat text eol=crlf

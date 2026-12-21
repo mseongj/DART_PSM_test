@@ -1,0 +1,9 @@
+[package]
+name = "dart_kernel"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency, no_std, Anneal Profile v1 compliant scalar decision kernel for DART-PSM"
+
+# Anneal Profile v1 requirement: zero normal or build dependencies.
+[dependencies]

@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/dart_kernel",
+    "crates/dart_sim",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"

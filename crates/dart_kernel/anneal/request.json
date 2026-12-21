@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "compilation": {
+    "source_root": "..",
+    "crate_root": "src/lib.rs",
+    "crate_name": "dart_kernel",
+    "edition": "2021",
+    "source_files": ["src/lib.rs"]
+  },
+  "scope": { "kind": "crate" },
+  "proof": {
+    "source_root": ".",
+    "sources": [
+      { "module": "Spec", "path": "Spec.lean", "role": "specification" },
+      { "module": "Proof.MirExec", "path": "Proof/MirExec.lean", "role": "proof" },
+      { "module": "Proof.F0_TRemProj", "path": "Proof/F0_TRemProj.lean", "role": "proof" },
+      { "module": "Proof.F1_Defer", "path": "Proof/F1_Defer.lean", "role": "proof" },
+      { "module": "Proof.F2_Miad", "path": "Proof/F2_Miad.lean", "role": "proof" },
+      { "module": "Proof.F3_NextPhase", "path": "Proof/F3_NextPhase.lean", "role": "proof" },
+      { "module": "Proof.F4_LnQ16", "path": "Proof/F4_LnQ16.lean", "role": "proof" },
+      { "module": "Proof.F5_TailWeight", "path": "Proof/F5_TailWeight.lean", "role": "proof" },
+      { "module": "Proof.F6a_Step2", "path": "Proof/F6a_Step2.lean", "role": "proof" },
+      { "module": "Proof.F6_TailTime", "path": "Proof/F6_TailTime.lean", "role": "proof" },
+      { "module": "Proof", "path": "Proof.lean", "role": "proof" }
+    ]
+  }
+}
